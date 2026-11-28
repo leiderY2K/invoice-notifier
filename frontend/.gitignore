@@ -1,0 +1,8 @@
+# Dependencias y build
+node_modules/
+dist/
+
+# Variables de entorno locales (pueden contener secretos)
+.env
+.env.local
+.env.*.local
