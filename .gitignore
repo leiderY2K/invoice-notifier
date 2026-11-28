@@ -1,0 +1,8 @@
+# Variables de entorno locales (secretos) — no versionar
+.env
+.env.local
+
+# Archivo de reglas del workspace (no forma parte del proyecto)
+AGENTS.md
+
+# (bin/, obj/ y node_modules/ ya se ignoran en sus .gitignore correspondientes)

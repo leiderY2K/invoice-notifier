@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="invoice-notifier-api/invoice-notifier-api.csproj" />
+  <Project Path="InvoiceNotifier.Application/InvoiceNotifier.Application.csproj" />
+  <Project Path="InvoiceNotifier.Domain/InvoiceNotifier.Domain.csproj" />
+  <Project Path="InvoiceNotifier.Infrastructure/InvoiceNotifier.Infrastructure.csproj" />
+  <Project Path="InvoiceNotifier.UnitTests/InvoiceNotifier.UnitTests.csproj" />
+</Solution>

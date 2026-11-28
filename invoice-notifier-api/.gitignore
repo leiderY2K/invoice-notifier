@@ -1,0 +1,12 @@
+# Archivos de compilación (contienen copias de appsettings.json y pueden filtrar secretos)
+bin/
+obj/
+
+# IDE / usuario
+.vs/
+.idea/
+*.user
+*.suo
+
+# Archivos locales con configuración sensible
+appsettings.*.local.json

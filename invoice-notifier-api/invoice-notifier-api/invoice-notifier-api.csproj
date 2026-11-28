@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>invoice_notifier_api</RootNamespace>
+    <UserSecretsId>bafb5b78-4489-4af3-88ed-433495cda995</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\InvoiceNotifier.Application\InvoiceNotifier.Application.csproj" />
+    <ProjectReference Include="..\InvoiceNotifier.Infrastructure\InvoiceNotifier.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
